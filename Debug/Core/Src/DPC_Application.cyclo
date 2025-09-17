@@ -1,0 +1,17 @@
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:2349:22:LL_TIM_SetAutoReload	1
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h:894:22:LL_GPIO_SetOutputPin	1
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h:923:22:LL_GPIO_ResetOutputPin	1
+../Core/Src/DPC_Application.c:123:6:DPC_APPLICATION_Init	3
+../Core/Src/DPC_Application.c:315:6:DPC_APPLICATION_Process	1
+../Core/Src/DPC_Application.c:338:6:DPC_FSM_WAIT_Func	10
+../Core/Src/DPC_Application.c:391:6:DPC_FSM_IDLE_Func	13
+../Core/Src/DPC_Application.c:466:6:DPC_FSM_INIT_Func	11
+../Core/Src/DPC_Application.c:547:6:DPC_FSM_START_Func	6
+../Core/Src/DPC_Application.c:601:6:DPC_FSM_RUN_Func	25
+../Core/Src/DPC_Application.c:843:6:DPC_FSM_STOP_Func	3
+../Core/Src/DPC_Application.c:885:6:DPC_FSM_ERROR_Func	9
+../Core/Src/DPC_Application.c:974:6:HAL_TIM_PeriodElapsedCallback	40
+../Core/Src/DPC_Application.c:1318:6:HAL_GPIO_EXTI_Callback	8
+../Core/Src/DPC_Application.c:1359:6:HAL_COMP_TriggerCallback	7
+../Core/Src/DPC_Application.c:1516:29:DPC_ProtectionDetect	19
+../Core/Src/DPC_Application.c:1579:6:HAL_UART_RxCpltCallback	1

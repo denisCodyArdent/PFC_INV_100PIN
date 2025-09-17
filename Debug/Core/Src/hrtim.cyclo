@@ -1,0 +1,4 @@
+../Core/Src/hrtim.c:36:6:MX_HRTIM1_Init	125
+../Core/Src/hrtim.c:726:6:HAL_HRTIM_MspInit	8
+../Core/Src/hrtim.c:868:6:HAL_HRTIM_MspPostInit	2
+../Core/Src/hrtim.c:909:6:HAL_HRTIM_MspDeInit	2

@@ -1,0 +1,17 @@
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:2349:22:LL_TIM_SetAutoReload	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h:894:22:LL_GPIO_SetOutputPin	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h:923:22:LL_GPIO_ResetOutputPin	16	static
+../Core/Src/DPC_Application.c:123:6:DPC_APPLICATION_Init	104	static
+../Core/Src/DPC_Application.c:315:6:DPC_APPLICATION_Process	8	static
+../Core/Src/DPC_Application.c:338:6:DPC_FSM_WAIT_Func	16	static
+../Core/Src/DPC_Application.c:391:6:DPC_FSM_IDLE_Func	32	static
+../Core/Src/DPC_Application.c:466:6:DPC_FSM_INIT_Func	32	static
+../Core/Src/DPC_Application.c:547:6:DPC_FSM_START_Func	16	static
+../Core/Src/DPC_Application.c:601:6:DPC_FSM_RUN_Func	16	static
+../Core/Src/DPC_Application.c:843:6:DPC_FSM_STOP_Func	16	static
+../Core/Src/DPC_Application.c:885:6:DPC_FSM_ERROR_Func	16	static
+../Core/Src/DPC_Application.c:974:6:HAL_TIM_PeriodElapsedCallback	40	static
+../Core/Src/DPC_Application.c:1318:6:HAL_GPIO_EXTI_Callback	16	static
+../Core/Src/DPC_Application.c:1359:6:HAL_COMP_TriggerCallback	16	static
+../Core/Src/DPC_Application.c:1516:29:DPC_ProtectionDetect	16	static
+../Core/Src/DPC_Application.c:1579:6:HAL_UART_RxCpltCallback	24	static

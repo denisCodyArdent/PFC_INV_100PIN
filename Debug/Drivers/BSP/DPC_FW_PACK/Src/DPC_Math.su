@@ -1,0 +1,12 @@
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:57:10:DCP_MTH_Average	16	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:78:10:DCP_MTH_Average2Stages	16	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:101:10:DCP_MTH_Average3Stages	16	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:129:10:DCP_MTH_Average4Stages	16	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:162:10:DCP_MTH_MovingAverage	16	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:197:13:DCP_MTH_RampInit	32	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:230:9:DCP_MTH_RampGeneration	16	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:259:13:DCP_MTH_ExpFuncInit	48	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:310:9:DCP_MTH_ExpFuncGeneration	32	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:347:13:DCP_MTH_SlopeLimiterInit	24	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:362:9:DCP_MTH_SlopeLimiter	16	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Math.c:388:6:DCP_MTH_SlopeLimiterReset	16	static

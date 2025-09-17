@@ -1,0 +1,6 @@
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Pid.c:63:6:DPC_PIs32Init	24	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Pid.c:101:9:DPC_PIs32Type0	24	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Pid.c:157:9:DPC_PIs32Type1	24	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Pid.c:230:9:DPC_PIs32Type2	24	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Pid.c:294:6:DPC_PIs32Reset	16	static
+../Drivers/BSP/DPC_FW_PACK/Src/DPC_Pid.c:311:6:DPC_PIs32_LimitsUpdate	16	static
